@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "apps-in-toss": {
+      "command": "C:\\Users\\beaut\\scoop\\shims\\ax.exe",
+      "args": ["mcp", "start"]
+    }
+  }
+}
